@@ -1,0 +1,15 @@
+# User-specific app data and transient state
+progress.json
+*.tmp
+*.bak
+
+# Local build and editor artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+*.cache
+Thumbs.db
+Desktop.ini
